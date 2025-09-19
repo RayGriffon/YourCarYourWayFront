@@ -1,3 +1,8 @@
+# YourCarYourWay
+
+- [Backend](https://github.com/RayGriffon/YourCarYourWay)
+- [Frontend (ce dépôt)](https://github.com/RayGriffon/YourCarYourWayFront)
+
 # PocChatFrontend
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.1.
